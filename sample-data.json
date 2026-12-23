@@ -1,0 +1,11 @@
+{
+  "bookings": [
+    {
+      "name": "Demo Family",
+      "pkg": "Beach holiday 7 days",
+      "seats": 4,
+      "total": 3200,
+      "paid": 3200
+    }
+  ]
+}
